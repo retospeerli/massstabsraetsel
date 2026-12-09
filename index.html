@@ -11,7 +11,7 @@
 <div id="result" class="overlay" hidden><div class="panel"><div class="eyebrow">MISSION FEHLGESCHLAGEN</div><h1>Game Over</h1><p id="reason"></p><button id="restart">Neu starten</button></div></div><div id="successHint" hidden>Alle drei Stifte stimmen! Der Zugangscode steht hinter der Tür.</div>
 <script id="logic">
 // Zugangscode hier anpassen. Standard: der vom Müller-Rätsel ausgegebene Code.
-const ENTRY_CODE='825416', ACCESS_CODE='368291', LIMIT=180000;
+const ENTRY_CODE='910428', ACCESS_CODE='368291', LIMIT=180000;
 class Puzzle {
  constructor(random=Math.random){this.random=random;this.reset()}
  reset(){this.targets=[2,3,5];for(let i=2;i>0;i--){const j=Math.floor(this.random()*(i+1));[this.targets[i],this.targets[j]]=[this.targets[j],this.targets[i]]}this.index=0;this.phase='ready';this.deadline=0;this.error='';this.pieces=[]}
